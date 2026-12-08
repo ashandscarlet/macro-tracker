@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark only">
+<title>Macro Tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="board">
+  <header class="head">
+    <span id="dayLabel">DAY – / –</span>
+    <span id="dateLabel"></span>
+  </header>
+
+  <section class="hero">
+    <div class="total">
+      <div class="total-label">CALORIES · OF <span id="calTarget">–</span></div>
+      <div class="total-value"><span id="calNow">0</span></div>
+      <div class="bar"><div class="bar-fill bar-lime" id="calBar"></div></div>
+    </div>
+    <div class="total">
+      <div class="total-label">PROTEIN · OF <span id="proTarget">–</span>G</div>
+      <div class="total-value"><span id="proNow">0</span><span class="unit">g</span></div>
+      <div class="bar"><div class="bar-fill bar-amber" id="proBar"></div></div>
+    </div>
+  </section>
+
+  <div class="next-line">
+    <span id="nextLabel">Next —</span>
+    <span id="leftLabel"></span>
+  </div>
+
+  <section class="meals" id="mealGrid"></section>
+
+  <section class="weight" id="weightStrip">
+    <div class="weight-left">
+      <span class="weight-value" id="weightNow">—</span>
+      <svg id="spark" width="72" height="28" viewBox="0 0 72 28" aria-hidden="true"></svg>
+      <span class="weight-delta" id="weightDelta"></span>
+    </div>
+    <div class="weight-right">
+      <div id="closedDay">—</div>
+      <div id="bodyComp">—</div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span id="planNote">Sample data — replace with your own (see README)</span>
+    <span>macro tracker</span>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
