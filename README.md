@@ -157,4 +157,8 @@ Both should return `200`, and the config should show the sample goals.
 
 ---
 
+## 🙏 Credits
+
+Inspired by [Muse Charm Apps — Demo & Design Guide](https://github.com/jdtimothy/muse-charm-apps-demo) by [Joshua Timothy (@jdtimothy)](https://github.com/jdtimothy) — the measured 480×480 design guide, safe zones, notch geometry and sensor patterns for building apps for the Muse Charm.
+
 *Made with ☕ in Jersey City, for everyone trying to eat enough to grow.* 💪
