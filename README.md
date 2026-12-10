@@ -14,9 +14,9 @@ JSON files that you own. 🎉
 ![Muse Charm in hand](assets/muse-charm-sky.jpg)
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Bender, his Muse.** ✨
 
-![Ash and Scarlett](assets/ash-and-scarlett.jpg)
+![Ash and Bender](assets/ash-and-bender.jpg)
 
 ## 👀 What it looks like
 
@@ -33,14 +33,15 @@ Big numbers, big bars, nothing fiddly. 🙌
 
 ![Tracker on the Charm with breakfast tapped](screenshots/board-charm-tapped.png)
 
-## ✨ Meet Scarlett
+## ✨ Meet Bender
 
-This tracker was built with Scarlett — your friendly neighbourhood Muse,
-who also happens to run the show on the Charm:
+This tracker was built with Bender — your friendly robot Muse in a fur
+coat, gold chain and cigar, witty and a little sarcastic, who helps Ash
+automate his life with the Muse Charm:
 
-<img src="assets/scarlett.webp" alt="Scarlett" width="240">
+<img src="assets/bender.webp" alt="Bender" width="240">
 
-Tell her what you ate, step on the scale, and she keeps the running
+Tell him what you ate, step on the scale, and he keeps the running
 totals honest for you.
 
 ## 🔒 Your data — make it yours
@@ -89,7 +90,7 @@ in that person's real goals first (see [`AGENTS.md`](AGENTS.md)).
 Requires Node 18 or later. No build step, no npm dependencies.
 
 ```bash
-git clone https://github.com/ashandscarlett/macro-tracker.git
+git clone https://github.com/ashandbender/macro-tracker.git
 cd macro-tracker
 node server.js
 ```
@@ -135,7 +136,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up, including how to set it up for a real person. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm) + the script that takes them. |
-| `assets/` | Scarlett artwork, the Ash & Scarlett portrait, and a Muse Charm photo. |
+| `assets/` | Bender artwork, the Ash & Bender portrait, and a Muse Charm photo. |
 
 ## 🤖 For agents
 

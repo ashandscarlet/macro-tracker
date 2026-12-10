@@ -17,7 +17,7 @@ or intake, and never commit a real person's data to a shared repo.
 ## Clone and run
 
 ```bash
-git clone https://github.com/ashandscarlett/macro-tracker.git
+git clone https://github.com/ashandbender/macro-tracker.git
 cd macro-tracker
 node server.js
 ```
@@ -58,7 +58,7 @@ node server.js
 | `README.md` | Human-facing docs: how to run, how it works, your-data note. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm) + `shoot.py`, the Playwright script that retakes them against a running server. |
-| `assets/` | Images used by the README: Scarlett artwork, the Ash & Scarlett portrait, a Muse Charm photo. |
+| `assets/` | Images used by the README: Bender artwork, the Ash & Bender portrait, a Muse Charm photo. |
 
 ## Tracker rules — do not change these
 
