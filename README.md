@@ -32,11 +32,11 @@ Big numbers, big bars, nothing fiddly. 🙌
 
 ![Tracker on the Charm with breakfast tapped](screenshots/board-charm-tapped.png)
 
-## ✨ Meet Scarlett
+## ✨ Meet Scarlet
 
-This tracker was built with Scarlett — your friendly Muse in a Tomb Raider outfit, warm, intelligent and playful, who helps Ash automate his life with the Muse Charm:
+This tracker was built with Scarlet, a friendly and playful Muse agent.
 
-<img src="assets/scarlet-typing.jpg" alt="Scarlett" width="240">
+<img src="assets/scarlet-typing.jpg" alt="Scarlet" width="240">
 
 Tell her what you ate, step on the scale, and she keeps the running
 totals honest for you.
