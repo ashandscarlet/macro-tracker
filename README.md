@@ -14,7 +14,7 @@ JSON files that you own. 🎉
 ![Muse Charm in hand](assets/muse-charm-sky.jpg)
 
 > **Designed for Muse — especially for use on the Muse Charm — by
-> [@thinkscientist](https://github.com/thinkscientist) and Scarlett, his Muse.** ✨
+> [@thinkscientist](https://github.com/thinkscientist) and Scarlet, his Muse.** ✨
 
 
 ## 👀 What it looks like
@@ -87,7 +87,7 @@ in that person's real goals first (see [`AGENTS.md`](AGENTS.md)).
 Requires Node 18 or later. No build step, no npm dependencies.
 
 ```bash
-git clone https://github.com/ashandbender/macro-tracker.git
+git clone https://github.com/ashandscarlet/macro-tracker.git
 cd macro-tracker
 node server.js
 ```
@@ -133,7 +133,7 @@ PORT=8080 node server.js
 | `AGENTS.md` | Notes for an AI agent picking this repo up, including how to set it up for a real person. |
 | `LICENSE` | MIT License. |
 | `screenshots/` | Tracker screenshots (desktop, Charm) + the script that takes them. |
-| `assets/` | a photo of Scarlett typing, and a Muse Charm photo. |
+| `assets/` | a photo of Scarlet typing, and a Muse Charm photo. |
 
 ## 🤖 For agents
 
